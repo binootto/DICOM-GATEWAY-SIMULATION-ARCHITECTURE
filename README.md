@@ -1,3 +1,5 @@
+<img width="1161" height="636" alt="image" src="https://github.com/user-attachments/assets/236056f6-df0e-4d47-b58e-dc1f3bbefdd4" />
+
 # DICOM-GATEWAY-SIMULATION-ARCHITECTURE-WSL2
 
 Laboratório prático em ambiente **WSL2 (Ubuntu Linux)** para simular o fluxo de geração, recepção, encaminhamento e armazenamento de imagens médicas **DICOM** (`C-STORE`), combinando Python, utilitários **DCMTK** e um servidor **Orthanc** em contêiner.
